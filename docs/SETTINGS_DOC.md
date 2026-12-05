@@ -1,6 +1,8 @@
 # Settings Documentation
 
-<!-- Settings Dialog Image Here -->
+<p align="center">
+  <img src="images/settings_window.png" alt="Settings Window"/>
+</p>
 
 Open Settings with the settings button in the main window. Changes are kept only when you click **SAVE**.
 
