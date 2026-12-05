@@ -83,7 +83,7 @@ These apply to the **Blender** and **Cinema 4D** destinations, during the import
 
 ## Buttons
 
-- **Read Setup Guide:** Opens this document.
+- **Read Settings Guide:** Opens this document.
 
 - **AUTO SETUP:** 
     
