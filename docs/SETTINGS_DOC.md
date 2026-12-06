@@ -28,7 +28,11 @@ New model paths are used from the next **RUN**.
 
 ## General
 
-These apply to every destination except Daz Studio. They're used when the file is exported, so after a run you can change them, click **SAVE**, and click **EXPORT** to get a new file without running SAM3D again.
+- **Check for Updates at Startup:** *(On by default)*
+
+    When the app starts, it asks online whether a newer version is out. If there is one, it tells you which, and you get the new installer from your purchase email or library. Nothing about you or your files is sent. Turn it off and the app makes no internet connection except for Auto Setup.
+
+The other three apply to every destination except Daz Studio. They're used when the file is exported, so after a run you can change them, click **SAVE**, and click **EXPORT** to get a new file without running SAM3D again.
 
 - **Use Filename as Prefix:** *(On by default)*
 

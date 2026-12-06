@@ -1,6 +1,33 @@
-# SAM3D Human Mesh Recovery | Desktop App
+<h1 align="center">SAM3D Human Mesh Recovery | Desktop App</h1>
 
-*Quick Demo Gif Here*
+<!-- Quick Links -->
+<p align="center">
+  <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><strong>Buy</strong></a> ·
+  <a href="#features">Features</a> ·
+  <a href="docs/SAMPLES.md">Samples</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#known-limitations">Limitations</a> ·
+  <a href="LICENSE">License</a> ·
+  <a href="docs/PATCH_NOTES.md">Patch Notes</a> ·
+  <a href="docs/SETTINGS_DOC.md">Settings</a>
+</p>
+
+<br>
+
+<!-- Logotype -->
+<p align="center">
+  <img src="docs/images/sam3d-hmr_logotype_vertical.png" alt="UI" width=300/>
+  <!-- <img src="docs/images/sam3d-hmr_logotype.png" alt="UI" height=65/> -->
+</p>
+
+<!-- Desc -->
+<p align="center">
+  A Windows dekstop app/wrapper based on <a href="https://github.com/facebookresearch/sam-3d-body"> Meta's SAM3D Body</a> for image to 3D posed human mesh.<br>
+  <strong>Export rig, mesh and a calibrated camera to Blender, C4D or transfer pose to Genesis 8/9 figures in Daz Studio 6.</strong>
+</p>
+
+<br>
 
 <!-- Badges -->
 <p align="center">
@@ -13,25 +40,26 @@
   <a href="#requirements--compatibility"><img alt="Daz Studio 6 with Genesis 8, 8.1 and 9" src="https://img.shields.io/badge/Daz%20Studio-6%20%C2%B7%20Genesis%208%20%2F%208.1%20%2F%209-blue?style=flat-square&labelColor=black"></a>
 </p>
 
-<!-- Quick Links -->
+<br>
+
+<!-- UI Images -->
 <p align="center">
-  <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><strong>Buy</strong></a> ·
-  <a href="#features">Features</a> ·
-  <a href="#installation">Installation</a> ·
-  <a href="#usage">Usage</a> ·
-  <a href="#limitations">Limitations</a> ·
-  <a href="docs/PATCH_NOTES.md">Patch Notes</a> ·
-  <a href="docs/SETTINGS_DOC.md">Settings Doc</a>
+  <img src="docs/images/ui_merged.png" alt="UI" width=1000/>
 </p>
 
-A Windows app/wrapper based on SAM 3D Body to extract/reconstruct human mesh from images. 
-Exports rig, mesh and a calibrated camera to a standalone GLB or DCCs like Blender, Cinema 4D and Daz Studio 6 (pose transfer to Genesis 8/9 figures). <br>
+<br>
 
-SAM 3D Body can be accessed in multiple ways like via ComfyUI setups or Meta's official web interface but I couldn't find any desktop app solution for it and the official webapp doesn't do justice to the amazing features SAM 3D Body provides; it doesn't even export the calibrated camera or rig in the downloaded file.
+<!-- Call to Action -->
+<h3 align="center">
+  ✦ Available on → <a href="https://payhip.com">PAYHIP</a> | <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app">GUMROAD</a> ✦
+</h3>
 
-So I made it more accessible through this app with additional features. Setting up everything was a lot of technical work for a normal artist so I tried to make it simple with an **Auto Setup** feature.
+<br>
+<br>
 
-*Quick Demo Gif Here*
+[Meta's SAM3D Body](https://github.com/facebookresearch/sam-3d-body) can be accessed in multiple ways like via ComfyUI setups or it's [official web interface](https://aidemos.meta.com/segment-anything/editor/convert-body-to-3d) but I couldn't find any desktop app solution for it and the official webapp doesn't do justice to the amazing features SAM3D provides, it doesn't even export the calibrated camera or rig in the downloaded file.
+
+So I made it more accessible through this app with additional features. Setting up SAM3D Body was a lot of technical work for a normal artist so I tried to make it simple with an [Auto Setup](./docs/SETTINGS_DOC.md#model-paths) feature.
 
 <a id="unsigned-exe-note"></a>
 
@@ -44,13 +72,29 @@ So I made it more accessible through this app with additional features. Setting 
 
 <br>
 
+<!-- Sample Images -->
+<p align="center">
+  <img src="docs/images/real_sample.jpg" alt="Sample"/>
+
+  <img src="docs/images/sketch_sample.jpg" alt="Sample"/>
+</p>
+
+<h3 align="center">
+  <a href="https://payhip.com">View All Samples</a>
+</h3>
+
+
 # Features
 
-- Runs completely local on your NVIDIA GPU. No account, no license check, and nothing leaves the PC.
+- Runs completely local on your NVIDIA GPU.
+
 - Sets up all dependencies in one click. *(No Python or Node.js needed. Everything is bundled or downloads automatically!)*
+
 - **Direct export options to Blender, Cinema 4D or pose transfer to selected Genesis 8/9 figure in Daz Studio 6.**
+
 - No AI credits or subscription hassle, only a one-time purchase fee.
 - Free access to all future updates.
+
 - Custom designed Teenage Engineering/Dieter Rams inspired UI, because the internet has enough AI-slop dashboards.
 
 <br>
@@ -60,14 +104,19 @@ So I made it more accessible through this app with additional features. Setting 
 **System Requirements:**
 
 - Windows 10/11 64-bit.
+
 - NVIDIA GPU with about 8 GB of VRAM (GTX 900 to RTX 50 series) and a recent driver. *(No AMD GPU, as CUDA doesn't work on it)*
+
 - Disk space: about 1 GB for the app plus the dependencies download. *(approx. 10 GB)*
-- Internet, only for Auto Setup.
+
+- Internet, only for Auto Setup and the update check at startup *(can be turned off in Settings)*.
 
 **DCC Compatibility:**
 
 - Blender 4.2 LTS or newer
+
 - Cinema 4D 2023 or newer
+
 - Daz Studio 6 only (not 4.x) with Genesis 8, 8.1 and 9.
 
 <br>
@@ -75,9 +124,12 @@ So I made it more accessible through this app with additional features. Setting 
 # Installation
 
 1. Download the latest version's installer from your product page.
-1. Run the installer.
-1. Choose a location to unpack the files to.
-1. Start the app using `SAM3D-HMR.exe`.
+
+1. Run the installer. *(No admin rights needed, it installs for your Windows user only)*
+
+1. Choose a folder with about 10 GB free. Auto Setup downloads the AI models and PyTorch into it.
+
+1. Start SAM3D-HMR from the Start menu or using exe.
 
 > [!IMPORTANT]
 > **Windows SmartScreen or Smart App Control will show "Windows protected your PC" or may block the installer or app from running at all.**
@@ -86,19 +138,18 @@ So I made it more accessible through this app with additional features. Setting 
 
 ### Updating:
 
-<!-- PENDING! -->
+When a new version is out, the app tells you at startup.
 
-The app is completely portable.
+1. Close SAM3D-HMR.
 
-- Download the latest release zip.
+1. Download the new version's installer from your purchase page and run it.
 
-- Except `Python/` folder extract everything into the folder where previous version is, choose `replace all`. <br>
+It updates the app in its folder. Your settings, the downloaded models and PyTorch stay, so you don't need Auto Setup again. If a DCC plugin changed, the app tells you to install it again.
 
-This way you don't have to re-download all the models and only the changed files are replaced. <br>
-You can replace the `Python/` folder too but it doesn't change for minor patches and has a lot of small files which will tank the extraction process for no reason. <br>
+### Uninstalling:
 
-> [!IMPORTANT]
->**You only have to replace `Python/` folder if I explicitly mention it on the download page, that is when the app has any major changes.**
+`Windows Settings > Apps > Installed apps > SAM3D-HMR > Uninstall`. <br>
+It asks whether to also delete the downloaded files (about 9 GB) and your settings.
 
 <br>
 
@@ -133,7 +184,7 @@ Images are processed one after another. The AI models stay loaded between images
 
 <br>
 
-# NOTES
+# Notes
 
 - **Output For Blender & C4D:**
 
@@ -153,6 +204,12 @@ Images are processed one after another. The AI models stay loaded between images
 
     If `CAMERA + BG` is checked it will still send the calibrated camera but the Genesis figure won't match the source silhouette, obviously.
 
+- **WebView2 (Windows 10):**
+
+    The app's window is drawn by Microsoft Edge WebView2 Runtime. Windows 11 includes it, but some Windows 10 PCs don't have it.
+
+    If it's missing, the app tells you at startup and offers to download Microsoft's installer. Run it, then start SAM3D-HMR again.
+
 <br>
 
 # Known Limitations
@@ -165,9 +222,7 @@ Images are processed one after another. The AI models stay loaded between images
 
 - **Supported Image Formats:** jpg, png, webp, bmp, tif.
 
-- Images dragged from a web page don't work yet.
-
-- **Taskbar pinning:** Pinning the running app pins `pythonw.exe` because the launcher starts the bundled Python. Instead, pin a shortcut to `SAM3D-HMR.exe`.
+- Images dragged from sources which are not on disk (like browser or from other apps) don't work yet. 
 
 <br>
 
@@ -177,6 +232,6 @@ The app is commercial software under the end user license agreement in [LICENSE]
 
 The Blender add-on (`dcc_plugins/blender/SAM3D-HMR-Link`) is the exception. It's licensed under the GNU GPL, version 2 or later (see the `LICENSE` file in its folder), as Blender expects of add-ons.
 
-SAM 3D Body, DINOv3, MoGe, their model weights, and the bundled Python packages are third-party components under their own licenses. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). SAM 3D Body and its weights are under Meta's SAM License, which you agree to by running Auto Setup or using the app.
+SAM3D, DINOv3, MoGe, their model weights, and the bundled Python packages are third-party components under their own licenses. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). SAM3D and its weights are under Meta's SAM License, which you agree to by running Auto Setup or using the app.
 
 This is an unofficial project and is not affiliated with or endorsed by Meta, Maxon or the Blender Foundation.

@@ -475,28 +475,6 @@ replaced. The full license text is in
 python\Lib\site-packages\opencv_python-5.0.0.93.dist-info\LICENSE-3RD-PARTY.txt.
 
 ==============================================================================
-7-Zip (the installer's self-extractor)
-==============================================================================
-7-Zip Copyright (C) 1999-2026 Igor Pavlov.
-Source: https://www.7-zip.org
-The installer that unpacks this app folder (SAM3D-HMR_v<version>_x64-installer.exe) uses parts
-of the 7-Zip program: its self-extracting module, 7z.sfx, followed by the app's 7z archive. The
-module is unchanged except for its manifest, which lets it run without administrator rights.
-License: GNU Lesser General Public License, version 2.1 or later. Its source code is at
-https://www.7-zip.org.
-
-    This library is free software; you can redistribute it and/or modify it under the terms
-    of the GNU Lesser General Public License as published by the Free Software Foundation;
-    either version 2.1 of the License, or (at your option) any later version.
-
-    This library is distributed in the hope that it will be useful, but WITHOUT ANY
-    WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-    PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.
-
-    You can receive a copy of the GNU Lesser General Public License from
-    http://www.gnu.org/
-
-==============================================================================
 MPL-2.0 packages: certifi 2026.7.22, orjson 3.13.0, pathspec 1.1.1, tqdm 4.70.1
 ==============================================================================
 Included unmodified. Source:
