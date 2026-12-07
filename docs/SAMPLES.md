@@ -1,5 +1,7 @@
 # Real Image Samples
 
+Works on photos and realistic renders, even with odd angles, armour, loose clothes or a partly hidden body.
+
 <p align="center">
 
   <img src="images/real_sample_01.jpg" alt="Real Sample 01"/>
@@ -13,6 +15,8 @@
 </p>
 
 # Sketch Samples
+
+Works on drawings, cartoons, even a rough stick figure or a human-like primate.
 
 <p align="center">
 

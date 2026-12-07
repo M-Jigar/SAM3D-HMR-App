@@ -5,9 +5,9 @@
   <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><strong>Buy</strong></a> ·
   <a href="#features">Features</a> ·
   <a href="docs/SAMPLES.md">Samples</a> ·
+  <a href="#before-you-buy">Before You Buy</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
-  <a href="#known-limitations">Limitations</a> ·
   <a href="LICENSE">License</a> ·
   <a href="docs/PATCH_NOTES.md">Patch Notes</a> ·
   <a href="docs/SETTINGS_DOC.md">Settings</a>
@@ -24,7 +24,7 @@
 <!-- Desc -->
 <p align="center">
   A Windows dekstop app/wrapper based on <a href="https://github.com/facebookresearch/sam-3d-body"> Meta's SAM3D Body</a> for image to 3D posed human mesh.<br>
-  <strong>Export rig, mesh and a calibrated camera to Blender, C4D or transfer pose to Genesis 8/9 figures in Daz Studio 6.</strong>
+  <strong>Export rig, mesh and a calibrated camera to GLB, Blender, Cinema 4D or transfer pose to Genesis 8/9 figures in Daz Studio 6.</strong>
 </p>
 
 <br>
@@ -66,9 +66,9 @@ So I made it more accessible through this app with additional features. Setting 
 > [!IMPORTANT]
 > The .exe is not code-signed. Code-signing certificates are costly for a small indie app, so **Windows SmartScreen or Smart App Control will show "Windows protected your PC" or may block the installer or app from running at all.**
 >
-> Smart App Control is a very wrongly implemented feature by Windows. It blocks any app under the "untrusted publisher" label. **I recommend turning it off via `Windows Security > App & Browser Control > Smart App Control settings > Off`**, for this app and in general too. They're killing the incentive among indie devs to make and distribute desktop apps because of this feature.
+> This is completely fine, Smart App Control is a very wrongly implemented feature by Windows. It blocks any app under the "untrusted publisher" label. **I recommend turning it off via `Windows Security > App & Browser Control > Smart App Control settings > Off`**, for this app and in general too. They're killing the incentive among indie devs to make and distribute desktop apps through of this feature.
 >
-> This is nothing to worry about, I am a 3D artist myself and am not here to exploit anyone. You can always reach out to me via my social links in profile or [HERE](https://bio.site/oblvyn).
+> I am a 3D artist myself and am not here to exploit anyone. You can always reach out to me via my social links in profile or [HERE](https://bio.site/oblvyn).
 
 <br>
 
@@ -80,7 +80,7 @@ So I made it more accessible through this app with additional features. Setting 
 </p>
 
 <h3 align="center">
-  <a href="https://payhip.com">View All Samples</a>
+  <a href="docs/SAMPLES.md">View All Samples</a>
 </h3>
 
 
@@ -93,6 +93,7 @@ So I made it more accessible through this app with additional features. Setting 
 - **Direct export options to Blender, Cinema 4D or pose transfer to selected Genesis 8/9 figure in Daz Studio 6.**
 
 - No AI credits or subscription hassle, only a one-time purchase fee.
+
 - Free access to all future updates.
 
 - Custom designed Teenage Engineering/Dieter Rams inspired UI, because the internet has enough AI-slop dashboards.
@@ -113,9 +114,9 @@ So I made it more accessible through this app with additional features. Setting 
 
 **DCC Compatibility:**
 
-- Blender 4.2 LTS or newer
+- Blender 4.2 LTS or newer.
 
-- Cinema 4D 2023 or newer
+- Cinema 4D 2023 or newer.
 
 - Daz Studio 6 only (not 4.x) with Genesis 8, 8.1 and 9.
 
@@ -184,54 +185,67 @@ Images are processed one after another. The AI models stay loaded between images
 
 <br>
 
-# Notes
+# Before You Buy
+
+- The installer and app `.exe` are unsigned, refer to [Unsigned Executable Note](#unsigned-exe-note) for more info.
+
+- Outputs are rough estimation based on trained AI models.
+
+- Extreme close-up shots or images with flat backdrop and no props leads to not enough tracking points for camera and will induce a slight lean to the figure. Basically it negatively affects the overall accuracy of output, be it camera or pose.
 
 - **Output For Blender & C4D:**
 
-    It will be an untextured body-model mesh, with no clothes or hair.
+    - It will be an untextured body-model mesh, with no clothes or hair.
 
-    A 127-joint [Momentum Human Rig (MHR)](https://github.com/facebookresearch/MHR), not Mixamo or Rigify.
+    - A 127-joint [MHR (Momentum Human Rig)](https://github.com/facebookresearch/MHR), not Mixamo or Rigify.
 
-    Pose-corrective shape keys and `SAM3D_BodyShape`.
+    - Pose-corrective shape keys and `SAM3D_BodyShape`.
 
-    The rig is meant for small pose tweaks. You can animate it, but not for highly detailed animations.
+    - The rig is meant for small pose tweaks. You can animate it, but not for highly detailed animations.
 
 - **Output For Daz:**
 
-    The app works in transfer mode.
+    - The app works in transfer mode.
 
-    It will retarget the generated MHR to the selected Genesis figure's skeleton and match the pose as accurately as possible.
+    - It will retarget the generated [MHR](https://github.com/facebookresearch/MHR) to the selected Genesis figure's skeleton and match the pose as accurately as possible.
 
-    If `CAMERA + BG` is checked it will still send the calibrated camera but the Genesis figure won't match the source silhouette, obviously.
+    - If `CAMERA + BG` is checked it will still send the calibrated camera but the Genesis figure won't match the source silhouette, obviously.
+
+- **NVIDIA GPU Only:** SAM3D runs on CUDA only, so an NVIDIA GPU with at least 8 GB VRAM is required.
 
 - **WebView2 (Windows 10):**
 
-    The app's window is drawn by Microsoft Edge WebView2 Runtime. Windows 11 includes it, but some Windows 10 PCs don't have it.
+  The app's window is drawn by Microsoft Edge WebView2 Runtime. Windows 11 includes it, but some Windows 10 PCs don't have it.
 
-    If it's missing, the app tells you at startup and offers to download Microsoft's installer. Run it, then start SAM3D-HMR again.
+  If it's missing, the app tells you at startup and offers to download Microsoft's installer. Run it, then start SAM3D-HMR again.
+
+- **Load & Process Time:**
+
+  - Since it runs locally the app has to load models onto GPU so the first RUN after starting the app loads SAM3D and the camera estimation models, which takes about 10–45 seconds. It's slower when the app is on a hard drive, and the very first run after Auto Setup can take a few minutes.
+
+  - After that the models stay loaded, so each image takes about 3–10 seconds depending on GPU power.
+
+  - After 10 minutes without a run, the models are unloaded to free the GPU's memory, so the next RUN loads them again.
+
+  > [!NOTE]
+  > **Mentioned times are measured on an WD-SN770 NVMe and RTX 3060 Ti, if you have better hadware it will be much faster.**
+
+### Possible Updates:
+
+- **Human Detector:** Currently detects only one human in the image because no ViTDet or any other human detector is implemented yet. so the app uses the whole image as the bounding box. On using image with multiple humans in it, a random person will be selected.
+
+- **FOV Estimation:** Uses [MoGe2](https://github.com/microsoft/MoGe) which is also official recommend by Meta, On heavily cropped images or extreme lenses, MoGe's estimated FOV may still need minor manual adjustment. I Haven't tried any other models for this feature yet.
+
+- **Supported Image Formats:** jpg, png, webp, bmp, tif. Will be extended upon user's request.
+
+- **Dropping Images From Other Apps**: Images dragged from sources which are not on disk (like browser or from other apps) don't work yet.
 
 <br>
 
-# Known Limitations
+# Refund policy
 
-- **CUDA only:** SAM3D runs on CUDA only, so an NVIDIA GPU with at least 8 GB VRAM is required.
+I provide a 7-day compatibility refund policy.
 
-- **One Human Per Image (can be improved):** Works correctly with only one human in the image because no ViTDet or any other human detector is implemented yet, so the app currently uses the whole image as the bounding box.
-
-- **FOV Estimation:** On heavily cropped images or extreme lenses, MoGe's estimated FOV may still need minor manual adjustment.
-
-- **Supported Image Formats:** jpg, png, webp, bmp, tif.
-
-- Images dragged from sources which are not on disk (like browser or from other apps) don't work yet. 
-
-<br>
-
-# License
-
-The app is commercial software under the end user license agreement in [LICENSE](LICENSE): one license per person, no redistribution.
-
-The Blender add-on (`dcc_plugins/blender/SAM3D-HMR-Link`) is the exception. It's licensed under the GNU GPL, version 2 or later (see the `LICENSE` file in its folder), as Blender expects of add-ons.
-
-SAM3D, DINOv3, MoGe, their model weights, and the bundled Python packages are third-party components under their own licenses. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). SAM3D and its weights are under Meta's SAM License, which you agree to by running Auto Setup or using the app.
-
-This is an unofficial project and is not affiliated with or endorsed by Meta, Maxon or the Blender Foundation.
+All features, requirements and limitations have been clearly stated beforehand.
+To prevent lazy refunds and using the app for free,
+I can only offer a refund if the app or plugins completely refuses to run on your system even after meeting requirements and only after you have requested support to inspect and troubleshoot the issues.
