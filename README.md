@@ -156,7 +156,7 @@ It asks whether to also delete the downloaded files (about 9 GB) and your settin
 
 # Usage
 
-1. On first launch the app offers to run **Auto Setup**, which sets up PyTorch, the models and the SAM3D backend. Click **Yes**. It downloads ~7 GB *(~9 GB on disk)* into the app's folder, so wait while it finishes. *(If you skip it, you can run Auto Setup from Settings later.)*
+1. On first launch the app offers to run **Auto Setup**, which sets up PyTorch, the models and the SAM3D backend. Click **Yes**. It downloads ~6.4 GB *(~9 GB on disk)* into the app's folder, so wait while it finishes. *(If you skip it, you can run Auto Setup from Settings later.)*
 
 1. Drag-drop or browse image(s) with a human in it. *(multiple humans not supported yet)*
 

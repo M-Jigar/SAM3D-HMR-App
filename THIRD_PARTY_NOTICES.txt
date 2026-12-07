@@ -3,7 +3,8 @@ SAM3D-HMR
 
 This app uses the third-party components listed below. Each is the property of its
 respective owners and is used under the license shown. Components marked "Not bundled"
-are downloaded from their original sources by Auto Setup and remain under their own terms.
+are downloaded by Auto Setup, from the developer's unmodified copy of the original files or
+from their original sources, and remain under their own terms.
 
 The app folder also contains a Python runtime (python\) and the Python packages the app runs
 on (NumPy, OpenCV, and others). Each package's license text is kept with it, in its
