@@ -51,9 +51,9 @@
 <br>
 <!-- Call to Action Buttons -->
 <p align="center">
-  <a href="https://payhip.com/b/ZJn91"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="40"><img alt="Payhip" src="https://img.shields.io/badge/Payhip-5C6AC4?style=for-the-badge&logo=payhip&logoColor=white" height="40"></a>
+  <a href="https://payhip.com/b/ZJn91"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="60"><img alt="Payhip" src="https://img.shields.io/badge/Payhip-5C6AC4?style=for-the-badge&logo=payhip&logoColor=white" height="60"></a>
   &nbsp;
-  <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="40"><img alt="Gumroad" src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black" height="40"></a>
+  <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="60"><img alt="Gumroad" src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black" height="60"></a>
 </p>
 <br>
 <br>
@@ -229,9 +229,9 @@ Images are processed one after another. The AI models stay loaded between images
 <br>
 <!-- Call to Action Buttons -->
 <p align="center">
-  <a href="https://payhip.com/b/ZJn91"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="40"><img alt="Payhip" src="https://img.shields.io/badge/Payhip-5C6AC4?style=for-the-badge&logo=payhip&logoColor=white" height="40"></a>
+  <a href="https://payhip.com/b/ZJn91"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="60"><img alt="Payhip" src="https://img.shields.io/badge/Payhip-5C6AC4?style=for-the-badge&logo=payhip&logoColor=white" height="60"></a>
   &nbsp;
-  <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="40"><img alt="Gumroad" src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black" height="40"></a>
+  <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="60"><img alt="Gumroad" src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black" height="60"></a>
 </p>
 <br>
 
