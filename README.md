@@ -2,7 +2,7 @@
 
 <!-- Quick Links -->
 <p align="center">
-  <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><strong>Buy</strong></a> ·
+  <a href="#buy"><strong>Buy</strong></a> ·
   <a href="#features">Features</a> ·
   <a href="docs/SAMPLES.md">Samples</a> ·
   <a href="#before-you-buy">Before You Buy</a> ·
@@ -41,19 +41,20 @@
 </p>
 
 <br>
-
+<a id="buy"></a>
 <!-- UI Images -->
 <p align="center">
   <img src="docs/images/ui_merged.png" alt="UI" width=1000/>
 </p>
 
 <br>
-
-<!-- Call to Action -->
-<h3 align="center">
-  ✦ Available on → <a href="https://payhip.com">PAYHIP</a> | <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app">GUMROAD</a> ✦
-</h3>
-
+<br>
+<!-- Call to Action Buttons (logo inside the coloured half) -->
+<p align="center">
+  <a href="https://payhip.com/b/ZJn91"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="40"><img alt="Payhip" src="https://img.shields.io/badge/Payhip-5C6AC4?style=for-the-badge&logo=payhip&logoColor=white" height="40"></a>
+  &nbsp;
+  <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="40"><img alt="Gumroad" src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black" height="40"></a>
+</p>
 <br>
 <br>
 
@@ -105,19 +106,14 @@ So I made it more accessible through this app with additional features. Setting 
 **System Requirements:**
 
 - Windows 10/11 64-bit.
-
 - NVIDIA GPU with about 8 GB of VRAM (GTX 900 to RTX 50 series) and a recent driver. *(No AMD GPU, as CUDA doesn't work on it)*
-
 - Disk space: about 1 GB for the app plus the dependencies download. *(approx. 10 GB)*
-
 - Internet, only for Auto Setup and the update check at startup *(can be turned off in Settings)*.
 
 **DCC Compatibility:**
 
 - Blender 4.2 LTS or newer.
-
 - Cinema 4D 2023 or newer.
-
 - Daz Studio 6 only (not 4.x) with Genesis 8, 8.1 and 9.
 
 <br>
@@ -125,11 +121,8 @@ So I made it more accessible through this app with additional features. Setting 
 # Installation
 
 1. Download the latest version's installer from your product page.
-
 1. Run the installer. *(No admin rights needed, it installs for your Windows user only)*
-
 1. Choose a folder with about 10 GB free. Auto Setup downloads the AI models and PyTorch into it.
-
 1. Start SAM3D-HMR from the Start menu or using exe.
 
 > [!IMPORTANT]
@@ -142,7 +135,6 @@ So I made it more accessible through this app with additional features. Setting 
 When a new version is out, the app tells you at startup.
 
 1. Close SAM3D-HMR.
-
 1. Download the new version's installer from your purchase page and run it.
 
 It updates the app in its folder. Your settings, the downloaded models and PyTorch stay, so you don't need Auto Setup again. If a DCC plugin changed, the app tells you to install it again.
@@ -157,27 +149,20 @@ It asks whether to also delete the downloaded files (about 9 GB) and your settin
 # Usage
 
 1. On first launch the app offers to run **Auto Setup**, which sets up PyTorch, the models and the SAM3D backend. Click **Yes**. It downloads ~6.4 GB *(~9 GB on disk)* into the app's folder, so wait while it finishes. *(If you skip it, you can run Auto Setup from Settings later.)*
-
 1. Drag-drop or browse image(s) with a human in it. *(multiple humans not supported yet)*
-
 1. Choose destination.
-
 1. Run.
 
 **Blender & C4D**:
 
 1. Install plugin.
-
 1. Restart the DCC. (for Blender, enable add-on from `Preferences > Add-ons`)
-
 1. Hit Run.
 
 **Daz**: *(One image per run, only the pose and camera are transferred.)*
 
 1. Install plugin.
-
 1. Hit Run.
-
 1. Select a figure, then run the `Apply SAM3D` script from the Content Library's Scripts folder or wherever you installed the plugin.
 
 Images are processed one after another. The AI models stay loaded between images and runs. <br>
@@ -196,20 +181,20 @@ Images are processed one after another. The AI models stay loaded between images
 - **Output For Blender & C4D:**
 
     - It will be an untextured body-model mesh, with no clothes or hair.
-
     - A 127-joint [MHR (Momentum Human Rig)](https://github.com/facebookresearch/MHR), not Mixamo or Rigify.
-
     - Pose-corrective shape keys and `SAM3D_BodyShape`.
-
     - The rig is meant for small pose tweaks. You can animate it, but not for highly detailed animations.
 
 - **Output For Daz:**
 
     - The app works in transfer mode.
-
     - It will retarget the generated [MHR](https://github.com/facebookresearch/MHR) to the selected Genesis figure's skeleton and match the pose as accurately as possible.
-
     - If `CAMERA + BG` is checked it will still send the calibrated camera but the Genesis figure won't match the source silhouette, obviously.
+
+> [!NOTE]
+> Pose corrective morphs are applied by default.<br>
+> If you want to drastically change the pose, set their values to 0 in your DCC or turn-off the [Apply Pose Corrective Morphs](./docs/SETTINGS_DOC.md#apply-pose-corrective-morphs) checkbox in app settings for future exports.<br>
+> Or else the figure will look weird with those morphs active.
 
 - **NVIDIA GPU Only:** SAM3D runs on CUDA only, so an NVIDIA GPU with at least 8 GB VRAM is required.
 
@@ -222,24 +207,35 @@ Images are processed one after another. The AI models stay loaded between images
 - **Load & Process Time:**
 
   - Since it runs locally the app has to load models onto GPU so the first RUN after starting the app loads SAM3D and the camera estimation models, which takes about 10–45 seconds. It's slower when the app is on a hard drive, and the very first run after Auto Setup can take a few minutes.
-
   - After that the models stay loaded, so each image takes about 3–10 seconds depending on GPU power.
-
   - After 10 minutes without a run, the models are unloaded to free the GPU's memory, so the next RUN loads them again.
 
-  > [!NOTE]
-  > **Mentioned times are measured on an WD-SN770 NVMe and RTX 3060 Ti, if you have better hadware it will be much faster.**
+> [!NOTE]
+> **Mentioned times are measured on an WD-SN770 NVMe and RTX 3060 Ti, if you have better hadware it will be much faster.**
 
 ### Possible Updates:
 
 - **Human Detector:** Currently detects only one human in the image because no ViTDet or any other human detector is implemented yet. so the app uses the whole image as the bounding box. On using image with multiple humans in it, a random person will be selected.
 
-- **FOV Estimation:** Uses [MoGe2](https://github.com/microsoft/MoGe) which is also official recommend by Meta, On heavily cropped images or extreme lenses, MoGe's estimated FOV may still need minor manual adjustment. I Haven't tried any other models for this feature yet.
+- **Facial Expressions**: Nothing is implemented for it currently, SAM3D Body doesn't provide anything but MHR has support for FACS-based facial expression system so I can potentially do something about it. Haven't looked deeper in to yet. 
+
+- **Better FOV Estimation:** Uses [MoGe2](https://github.com/microsoft/MoGe) which is also official recommend by Meta, On heavily cropped images or extreme lenses, MoGe's estimated FOV may still need minor manual adjustment. I Haven't tried any other models for this feature yet.
 
 - **Supported Image Formats:** jpg, png, webp, bmp, tif. Will be extended upon user's request.
 
 - **Dropping Images From Other Apps**: Images dragged from sources which are not on disk (like browser or from other apps) don't work yet.
 
+<br>
+<br>
+
+<!-- Call to Action Buttons (logo inside the coloured half) -->
+<p align="center">
+  <a href="https://payhip.com/b/ZJn91"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="40"><img alt="Payhip" src="https://img.shields.io/badge/Payhip-5C6AC4?style=for-the-badge&logo=payhip&logoColor=white" height="40"></a>
+  &nbsp;
+  <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" height="40"><img alt="Gumroad" src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black" height="40"></a>
+</p>
+
+<br>
 <br>
 
 # Refund policy
@@ -249,3 +245,5 @@ I provide a 7-day compatibility refund policy.
 All features, requirements and limitations have been clearly stated beforehand.
 To prevent lazy refunds and using the app for free,
 I can only offer a refund if the app or plugins completely refuses to run on your system even after meeting requirements and only after you have requested support to inspect and troubleshoot the issues.
+
+

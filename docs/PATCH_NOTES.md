@@ -1,5 +1,5 @@
 # Patch Notes
 
-- **v1.0** *(XX Dec 2026)*
+- **v1.0** (08-12-2026)
 
     - Initial release.
