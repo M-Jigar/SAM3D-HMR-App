@@ -39,6 +39,14 @@ Open Settings with the settings button in the main window. Changes are kept only
 
 ## General
 
+- ### Render UI on GPU:
+
+    *(OFF by default)*
+
+    Draws the app's windows on the graphics card instead of the CPU. Applies from the next start.<br>
+    **To avoid notorious UI bugs on Windows, it's switched off by default. If a window stays black, the app turns this off itself.**<br>
+    The human reconstruction always runs on the GPU anyway.<br>
+
 - ### Check for Updates at Startup:
 
     *(ON by default)*
