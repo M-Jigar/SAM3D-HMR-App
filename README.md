@@ -13,6 +13,17 @@
   <a href="docs/SETTINGS_DOC.md">Settings</a>
 </p>
 
+<!-- Badges -->
+<p align="center">
+  <a href="#requirements--compatibility"><img alt="Platform: Windows 10 / 11 x64" src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-blue?style=flat-square&labelColor=black"></a>
+  <a href="#requirements--compatibility"><img alt="NVIDIA GPU with 8 GB VRAM" src="https://img.shields.io/badge/NVIDIA%20GPU-8%20GB%20VRAM-blue?style=flat-square&labelColor=black&logo=nvidia&logoColor=white"></a>
+  <a href="LICENSE"><img alt="License: EULA" src="https://img.shields.io/badge/license-EULA-blue?style=flat-square&labelColor=black"></a>
+  <br>
+  <!-- <a href="#requirements--compatibility"><img alt="Blender 4.2+" src="https://img.shields.io/badge/Blender-4.2%2B-blue?style=flat-square&labelColor=black&logo=blender&logoColor=white"></a>
+  <a href="#requirements--compatibility"><img alt="Cinema 4D 2023+" src="https://img.shields.io/badge/Cinema%204D-2023%2B-blue?style=flat-square&labelColor=black&logo=cinema4d&logoColor=white"></a>
+  <a href="#requirements--compatibility"><img alt="Daz Studio 6 with Genesis 8, 8.1 and 9" src="https://img.shields.io/badge/Daz%20Studio-6%20%C2%B7%20Genesis%208%20%2F%208.1%20%2F%209-blue?style=flat-square&labelColor=black"></a> -->
+</p>
+
 <br>
 
 <!-- Logotype -->
@@ -27,18 +38,26 @@
   <strong>Export rig, mesh and a calibrated camera to GLB, Blender, Cinema 4D or transfer pose to Genesis 8/9 figures in Daz Studio 6.</strong>
 </p>
 
-<br>
+<!-- DCC -->
+<h4 align="center">EXPORT TO</h4>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="docs/images/glTF_500px_June16.png" alt="glTF" height="32"/>
+    </td>
+    <td align="center" valign="middle">
+      <img src="docs/images/blender_logo_white_text.png" alt="Blender" height="32"/>
+    </td>
+    <td align="center" valign="middle">
+      <img src="docs/images/c4d_classic_stacked_over-dark.png" alt="Cinema 4D" height="28"/>
+    </td>
+    <td align="center" valign="middle">
+      <img src="docs/images/daz3d_logotype.png" alt="Daz3D" height="32"/>
+    </td>
+  </tr>
+</table>
 
-<!-- Badges -->
-<p align="center">
-  <a href="#requirements--compatibility"><img alt="Platform: Windows 10 / 11 x64" src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-blue?style=flat-square&labelColor=black"></a>
-  <a href="#requirements--compatibility"><img alt="NVIDIA GPU with 8 GB VRAM" src="https://img.shields.io/badge/NVIDIA%20GPU-8%20GB%20VRAM-blue?style=flat-square&labelColor=black&logo=nvidia&logoColor=white"></a>
-  <a href="LICENSE"><img alt="License: EULA" src="https://img.shields.io/badge/license-EULA-blue?style=flat-square&labelColor=black"></a>
-  <br>
-  <a href="#requirements--compatibility"><img alt="Blender 4.2+" src="https://img.shields.io/badge/Blender-4.2%2B-blue?style=flat-square&labelColor=black&logo=blender&logoColor=white"></a>
-  <a href="#requirements--compatibility"><img alt="Cinema 4D 2023+" src="https://img.shields.io/badge/Cinema%204D-2023%2B-blue?style=flat-square&labelColor=black&logo=cinema4d&logoColor=white"></a>
-  <a href="#requirements--compatibility"><img alt="Daz Studio 6 with Genesis 8, 8.1 and 9" src="https://img.shields.io/badge/Daz%20Studio-6%20%C2%B7%20Genesis%208%20%2F%208.1%20%2F%209-blue?style=flat-square&labelColor=black"></a>
-</p>
+---
 
 <br>
 <a id="buy"></a>
@@ -48,7 +67,6 @@
 </p>
 
 <br>
-<br>
 <!-- Call to Action Buttons -->
 <p align="center">
   <a href="https://payhip.com/b/ZJn91"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" width="132"><img alt="Payhip" src="https://img.shields.io/badge/Payhip-5C6AC4?style=for-the-badge&logo=payhip&logoColor=white" width="135"></a>
@@ -56,8 +74,8 @@
   <a href="https://oblvyn.gumroad.com/l/sam3d-hmr-app"><img alt="Get it on" src="https://img.shields.io/badge/Get%20it%20on-black?style=for-the-badge" width="132"><img alt="Gumroad" src="https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black" width="158"></a>
 </p>
 <br>
-<br>
 
+---
 [Meta's SAM3D Body](https://github.com/facebookresearch/sam-3d-body) can be accessed in multiple ways like via ComfyUI setups or it's [official web interface](https://aidemos.meta.com/segment-anything/editor/convert-body-to-3d) but I couldn't find any desktop app solution for it and the official webapp doesn't do justice to the amazing features SAM3D provides, it doesn't even export the calibrated camera or rig in the downloaded file.
 
 So I made it more accessible through this app with additional features. Setting up SAM3D Body was a lot of technical work for a normal artist so I tried to make it simple with an [Auto Setup](./docs/SETTINGS_DOC.md#model-paths) feature.
