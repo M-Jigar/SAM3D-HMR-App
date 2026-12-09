@@ -40,22 +40,15 @@
 
 <!-- DCC -->
 <h4 align="center">EXPORT TO</h4>
-<table align="center">
-  <tr>
-    <td align="center" valign="middle">
-      <img src="docs/images/glTF_500px_June16.png" alt="glTF" height="32"/>
-    </td>
-    <td align="center" valign="middle">
-      <img src="docs/images/blender_logo_white_text.png" alt="Blender" height="32"/>
-    </td>
-    <td align="center" valign="middle">
-      <img src="docs/images/c4d_classic_stacked_over-dark.png" alt="Cinema 4D" height="28"/>
-    </td>
-    <td align="center" valign="middle">
-      <img src="docs/images/daz3d_logotype.png" alt="Daz3D" height="32"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/images/glTF_500px_June16.png" alt="glTF" height="32"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="docs/images/blender_logo_white_text.png" alt="Blender" height="32"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="docs/images/c4d_classic_stacked_over-dark.png" alt="Cinema 4D" height="28"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="docs/images/daz3d_logotype.png" alt="Daz3D" height="32"/>
+</p>
 
 ---
 
