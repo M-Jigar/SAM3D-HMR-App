@@ -228,7 +228,7 @@ Images are processed one after another. The AI models stay loaded between images
     - If `CAMERA + BG` is checked it will still send the calibrated camera but the Genesis figure won't match the source silhouette, obviously.
 
 > [!NOTE]
-> Pose corrective morphs are applied by default.<br>
+> Pose corrective morphs are applied by default. (Not for Daz)<br>
 > If you want to drastically change the pose, set their values to 0 in your DCC or turn-off the [Apply Pose Corrective Morphs](./docs/SETTINGS_DOC.md#apply-pose-corrective-morphs) checkbox in app settings for future exports.<br>
 > Or else the figure will look weird with those morphs active.
 
@@ -247,7 +247,7 @@ Images are processed one after another. The AI models stay loaded between images
   - After 10 minutes without a run, the models are unloaded to free the GPU's memory, so the next RUN loads them again.
 
 > [!NOTE]
-> **Mentioned times are measured on an WD-SN770 NVMe and RTX 3060 Ti, if you have better hadware it will be much faster.**
+> **Mentioned timings are measured on an WD-SN770 NVMe and RTX 3060 Ti, if you have better hardware it will be much faster.**
 
 ### Possible Updates:
 
