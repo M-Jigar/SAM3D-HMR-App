@@ -84,6 +84,31 @@ So I made it more accessible through this app with additional features. Setting 
 
 <br>
 
+<!-- GIFs -->
+<!-- <p align="center">
+  <img src="docs/images/clip_blender_gif.gif" alt="Sample" width="256"/>
+  &nbsp;&nbsp;
+  <img src="docs/images/clip_blender_gif.gif" alt="Sample" width="256"/>
+  &nbsp;&nbsp;
+  <img src="docs/images/clip_blender_gif.gif" alt="Sample" width="256"/>
+</p> -->
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="docs/images/clip_blender_gif.gif" alt="Blender GIF"/><br/>
+      <sub>Blender</sub>
+    </td>
+    <td align="center">
+      <img src="docs/images/clip_c4d_gif.gif" alt="C4D GIF"/><br/>
+      <sub>Cinema 4D</sub>
+    </td>
+    <td align="center">
+      <img src="docs/images/clip_daz_gif.gif" alt="Daz GIF"/><br/>
+      <sub>Daz Studio 6</b></sub>
+    </td>
+  </tr>
+</table>
+
 <!-- Sample Images -->
 <p align="center">
   <img src="docs/images/real_sample.jpg" alt="Sample"/>
