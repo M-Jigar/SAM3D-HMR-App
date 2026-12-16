@@ -34,7 +34,8 @@
 
 <!-- Desc -->
 <p align="center">
-  A Windows dekstop app/wrapper based on <a href="https://github.com/facebookresearch/sam-3d-body"> Meta's SAM3D Body</a> for image to 3D posed human mesh.<br>
+  A Windows dekstop app/wrapper based on <a href="https://github.com/facebookresearch/sam-3d-body"> Meta's SAM3D Body</a> for image to 3D posed human mesh. Ideal for fast concept work or quickly generating posed humans.
+  <br>
   <strong>Export rig, mesh and a calibrated camera to GLB, Blender, Cinema 4D or transfer pose to Genesis 8/9 figures in Daz Studio 6.</strong>
 </p>
 
@@ -69,9 +70,17 @@
 <br>
 
 ---
-[Meta's SAM3D Body](https://github.com/facebookresearch/sam-3d-body) can be accessed in multiple ways like via ComfyUI setups or it's [official web interface](https://aidemos.meta.com/segment-anything/editor/convert-body-to-3d) but I couldn't find any desktop app solution for it and the official webapp doesn't do justice to the amazing features SAM3D provides, it doesn't even export the calibrated camera or rig in the downloaded file.
+[Meta's SAM3D Body](https://github.com/facebookresearch/sam-3d-body) is primarily for spatial computing, robotics, and biomechanics. But I found it as a perfect fit for artistic uses like fast concept work or quickly generating posed humans as distant or secondary subjects in a render.
 
-So I made it more accessible through this app with additional features. Setting up SAM3D Body was a lot of technical work for a normal artist so I tried to make it simple with an [Auto Setup](./docs/SETTINGS_DOC.md#model-paths) feature.
+So I wanted make it more accessible to 3D artists through this desktop app. It completely packs the entire SAM3D's python and model setup process in a single "[Auto Setup](./docs/SETTINGS_DOC.md#model-paths)" button with an equally simple one click export to Blender, C4D or Daz Studio via their respective plugins.
+
+The future roadmap includes retargeting the generated [MHR (Momentum Human Rig)](https://arxiv.org/html/2511.15586v3) to other standard skeletons like Mixamo and Rigify and have plans on using SAM-Body4D for videos/animation. But I will need to do something about intersecting joints first as Genesis' bone lengths differ a lot from MHR, so cant promise anything, future updates are free anyways.
+
+I did it for Daz's Genesis 8 & 9 figures as they're more widely used. Pose transfer/retargeting is done as accurately as possible and stays completely true to the SAM3D's generated rig. So any minor inaccuracy simply comes from the current limits of the SAM3D model itself.
+
+SAM3D Body can be accessed in many ways like via ComfyUI setups or it's official web interface but I couldn't find any desktop app solution for it and the [official web interface](https://aidemos.meta.com/segment-anything/editor/convert-body-to-3d) only provides mesh with no rig or camera (atleast when I made this).
+
+<br>
 
 <a id="unsigned-exe-note"></a>
 
